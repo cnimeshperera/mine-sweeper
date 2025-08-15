@@ -13,7 +13,7 @@ You choose the grid size and number of mines, then reveal cells until you win or
 
 ### 2. Clone this project
 ```
-git clone https://github.com/yourusername/minesweeper.git
+git clone https://github.com/cnimeshperera/mine-sweeper.git
 cd minesweeper
 ```
 
